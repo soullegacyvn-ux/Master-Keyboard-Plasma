@@ -26,7 +26,11 @@ Looking for Gaming Mode? That is the [Master Keyboard Decky plugin](https://gith
 
 One purchase covers this edition and the Decky plugin on the same device.
 
+**Split keyboard** puts the keys in two groups for thumb typing on the US English layout. Use the layout button above the keys to switch between Full and Split. You can also turn on **Split keyboard** in Master Keyboard Settings.
+
 ## Install
+
+If you use Decky, open **Master Keyboard → Install or update Plasma keyboard**. For a standalone installation, follow the steps below.
 
 1. Download `master-keyboard-plasma-<version>.tar.gz` from [Releases](../../releases/latest) and extract it.
 2. In the extracted folder, run:
